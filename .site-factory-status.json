@@ -1,0 +1,127 @@
+{
+  "folderName": "meilleur-scarificateur-thermique",
+  "domain": "meilleur-scarificateur-thermique.fr",
+  "siteName": "Meilleur Scarificateur Thermique",
+  "amazonTag": "amazonwp0b-21",
+  "status": "in_progress",
+  "startedAt": "2026-12-02T00:59:32.730Z",
+  "lastUpdated": "2026-12-02T01:14:48.072Z",
+  "totalProducts": 9,
+  "completedCount": 9,
+  "products": [
+    {
+      "asin": "B0CL721R1P",
+      "title": "FUXTEC FX-BV240ECO (2-en-1, 4,1 kW)",
+      "titre_h1": "Avis FUXTEC FX-BV240ECO (2-en-1, 4,1 kW)",
+      "slug": "fuxtec-fx-bv240eco",
+      "categories": [
+        "2-en-1-emousseurs",
+        "grands-terrains",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2650
+    },
+    {
+      "asin": "B0CV7MTTK9",
+      "title": "Scheppach SC55P (4 kW, 40 cm)",
+      "titre_h1": "Avis Scheppach SC55P (4 kW, 40 cm)",
+      "slug": "scheppach-sc55p",
+      "categories": [
+        "grands-terrains",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2736
+    },
+    {
+      "asin": "B0CL78S32Q",
+      "title": "FUXTEC FX-BV240 (3-en-1, 4,1 kW)",
+      "titre_h1": "Avis FUXTEC FX-BV240 (3-en-1, 4,1 kW)",
+      "slug": "fuxtec-fx-bv240",
+      "categories": [
+        "2-en-1-emousseurs",
+        "grands-terrains",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2674
+    },
+    {
+      "asin": "B0GVRXQ5QP",
+      "title": "RURIS RXH909 (5,5 CV, 40 cm)",
+      "titre_h1": "Avis RURIS RXH909 (5,5 CV, 40 cm)",
+      "slug": "ruris-rxh909",
+      "categories": [
+        "grands-terrains",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2213
+    },
+    {
+      "asin": "B0GHRDWF8J",
+      "title": "AL-KO Combi Care 38,6 P (1,4 kW, 38 cm)",
+      "titre_h1": "Avis AL-KO Combi Care 38,6 P (1,4 kW, 38 cm)",
+      "slug": "al-ko-combi-care-38-6-p",
+      "categories": [
+        "2-en-1-emousseurs",
+        "avec-bac-de-ramassage",
+        "pas-chers-et-compacts"
+      ],
+      "status": "completed",
+      "words": 3243
+    },
+    {
+      "asin": "B0CW6JFZWY",
+      "title": "Scheppach SC50VARIO (4 kW, 40 cm)",
+      "titre_h1": "Avis Scheppach SC50VARIO (4 kW, 40 cm)",
+      "slug": "scheppach-sc50vario",
+      "categories": [
+        "grands-terrains",
+        "2-en-1-emousseurs",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2606
+    },
+    {
+      "asin": "B006O5II7M",
+      "title": "AL-KO Combi Care 38 P Comfort (1,3 kW)",
+      "titre_h1": "Avis AL-KO Combi Care 38 P Comfort (1,3 kW)",
+      "slug": "al-ko-combi-care-38-p-comfort",
+      "categories": [
+        "2-en-1-emousseurs",
+        "avec-bac-de-ramassage",
+        "pas-chers-et-compacts"
+      ],
+      "status": "completed",
+      "words": 2647
+    },
+    {
+      "asin": "B0BSS9K21K",
+      "title": "VITO Scarificateur Thermique (5,4 CV, 40 cm)",
+      "titre_h1": "Avis VITO Scarificateur Thermique (5,4 CV, 40 cm)",
+      "slug": "vito-scarificateur-thermique-40cm",
+      "categories": [
+        "grands-terrains",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2556
+    },
+    {
+      "asin": "B08JH848TB",
+      "title": "Stiga SVP 40 G (40 cm, 32 couteaux)",
+      "titre_h1": "Avis Stiga SVP 40 G (40 cm, 32 couteaux)",
+      "slug": "stiga-svp-40-g",
+      "categories": [
+        "couteaux-mobiles",
+        "grands-terrains",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2503
+    }
+  ]
+}
