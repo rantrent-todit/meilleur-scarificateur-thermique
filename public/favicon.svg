@@ -64,13 +64,25 @@
   <!-- Éléments vectoriels de la thématique -->
   <g filter="url(#softShadow)">
     
-    <g transform="translate(128, 128) scale(1.15) translate(-128, -128)">
-      <!-- Écusson de confiance -->
-      <path d="M128 36 L196 64 C196 142 162 192 128 214 C94 192 60 142 60 64 Z" fill="rgba(255,255,255,0.16)" stroke="#ffffff" stroke-width="12" stroke-linejoin="round" />
-      <!-- Coche de vérification d'expert -->
-      <path d="M96 122 L118 144 L162 98" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
-      <!-- Étoile d'or au sommet -->
-      <polygon points="128,52 133,65 147,65 136,73 140,86 128,78 116,86 120,73 109,65 123,65" fill="#fbbf24" stroke="none" />
+    <g transform="translate(128, 128) scale(1.12) translate(-128, -128)">
+      <!-- Ligne de sol et brins d'herbe stylisés -->
+      <path d="M40 190 Q84 182 128 190 T216 190" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="6" stroke-linecap="round" />
+      <path d="M58 188 L50 162 M76 186 L74 156 M180 186 L182 156 M198 188 L206 162" fill="none" stroke="#86efac" stroke-width="7" stroke-linecap="round" />
+      <!-- Guidon de scarificateur -->
+      <path d="M156 122 L192 60 L212 60" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+      <!-- Carter moteur thermique -->
+      <path d="M74 128 L160 128 L170 156 L66 156 Z" fill="rgba(255,255,255,0.22)" stroke="#ffffff" stroke-width="9" stroke-linejoin="round" />
+      <rect x="92" y="96" width="52" height="32" rx="8" fill="#0f172a" stroke="#ffffff" stroke-width="8" />
+      <!-- Ailettes de refroidissement moteur 4 temps -->
+      <line x1="102" y1="106" x2="134" y2="106" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" />
+      <line x1="102" y1="116" x2="134" y2="116" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" />
+      <!-- Rotor à couteaux / lames de scarification -->
+      <circle cx="118" cy="166" r="16" fill="#0f172a" stroke="#fbbf24" stroke-width="6" />
+      <line x1="106" y1="154" x2="130" y2="178" stroke="#fbbf24" stroke-width="5" stroke-linecap="round" />
+      <line x1="130" y1="154" x2="106" y2="178" stroke="#fbbf24" stroke-width="5" stroke-linecap="round" />
+      <!-- Roues avant & arrière -->
+      <circle cx="72" cy="164" r="17" fill="#0f172a" stroke="#ffffff" stroke-width="9" />
+      <circle cx="164" cy="162" r="20" fill="#0f172a" stroke="#ffffff" stroke-width="9" />
     </g>
   
   </g>

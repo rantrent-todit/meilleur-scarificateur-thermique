@@ -1,6 +1,7 @@
 ---
 titre: "Scheppach SC50VARIO (4 kW, 40 cm)"
 titre_h1: "Avis Scheppach SC50VARIO (4 kW, 40 cm)"
+marque: "Scheppach"
 description_courte: "Test vérifié du scarificateur thermique Scheppach SC50VARIO (4 kW, 40 cm) : moteur 5,5 CV, efficacité jusqu'à 1500 m² et avis terrain complet."
 description_longue: "Pensé pour l'entretien intensif des grandes pelouses jusqu'à 1500 m², le scarificateur thermique Scheppach SC50VARIO associe une motorisation 4 temps de 4 kW (5,5 CV) à une largeur de travail de 40 cm. Découvrez notre test vérifié complet, l'analyse des retours d'acheteurs réels et notre avis d'expert sur sa fiabilité, son ergonomie et ses performances sur le terrain."
 categories: ["grands-terrains","2-en-1-emousseurs","avec-bac-de-ramassage"]

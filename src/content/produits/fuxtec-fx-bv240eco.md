@@ -1,6 +1,7 @@
 ---
 titre: "FUXTEC FX-BV240ECO (2-en-1, 4,1 kW)"
 titre_h1: "Avis FUXTEC FX-BV240ECO (2-en-1, 4,1 kW)"
+marque: "FUXTEC"
 description_courte: "Test complet du scarificateur thermique FUXTEC FX-BV240ECO 2-en-1 de 4,1 kW : moteur 212 cm³, largeur 40 cm et performances sur grands terrains."
 description_longue: "Le FUXTEC FX-BV240ECO (2-en-1, 4,1 kW) s'adresse aux propriétaires de moyennes et grandes pelouses souhaitant disposer d'une vraie réserve de puissance thermique sans dépasser un budget maîtrisé. Doté d'un moteur 4 temps de 212 cm³, d'un châssis acier, d'une largeur de travail de 40 cm et d'un bac de ramassage de 40 litres, il concentre ses ressources sur la scarification profonde et l'évacuation directe du feutre végétal."
 categories: ["2-en-1-emousseurs","grands-terrains","avec-bac-de-ramassage"]

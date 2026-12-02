@@ -1,9 +1,10 @@
 ---
 titre: "RURIS RXH909 (5,5 CV, 40 cm)"
 titre_h1: "Avis RURIS RXH909 (5,5 CV, 40 cm)"
+marque: "RURIS"
 description_courte: "Scarificateur thermique RURIS RXH909 : moteur 4 temps 212 cc (5,5 CV), carter en fer, largeur 40 cm et bac 40 L taillés pour grands terrains."
 description_longue: "Pensé pour l'entretien intensif des pelouses moyennes à étendues, le scarificateur thermique RURIS RXH909 combine un moteur 4 temps de 212 cc développant 5,5 CV à 3400 tr/min, une largeur de travail de 400 mm et un robuste carter en fer. Doté d'un réservoir de 3,6 L et d'un bac de ramassage de 40 L, il vise les jardiniers exigeants qui privilégient la longévité mécanique et le couple disponible sur sol compact."
-categories: ["grands-terrains","avec-bac-de-ramassage"]
+categories: ["grands-terrains","avec-bac-de-ramassage","professionnels"]
 image_url: "https://m.media-amazon.com/images/I/81q+yMKp6+L._AC_UL960_FMwebp_QL65_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0GVRXQ5QP/?tag=amazonwp0b-21"
 meta_title: "Avis RURIS RXH909 (5,5 CV, 40 cm)"

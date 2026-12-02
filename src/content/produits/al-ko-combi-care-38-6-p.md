@@ -1,6 +1,7 @@
 ---
 titre: "AL-KO Combi Care 38,6 P (1,4 kW, 38 cm)"
 titre_h1: "Avis AL-KO Combi Care 38,6 P (1,4 kW, 38 cm)"
+marque: "AL-KO"
 description_courte: "Scarificateur thermique 3-en-1 AL-KO de 1,4 kW et 38 cm avec bac 55 L, rouleaux interchangeables sans outil et réglage sur 5 niveaux."
 description_longue: "L'AL-KO Combi Care 38,6 P (1,4 kW, 38 cm) combine moteur thermique 4 temps, double rouleau de scarification et d'aération interchangeable sans outil ainsi qu'un bac de ramassage de 55 litres. Pensé pour les pelouses de taille moyenne à grande sans contrainte de câble, cet appareil 3-en-1 mise sur un châssis en polypropylène léger et résistant à la corrosion."
 categories: ["2-en-1-emousseurs","avec-bac-de-ramassage","pas-chers-et-compacts"]

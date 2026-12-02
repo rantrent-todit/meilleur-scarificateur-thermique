@@ -7,6 +7,7 @@ import PointsFortsFaibles from '../../components/PointsFortsFaibles.astro';
 import BlocAvisClientsVerifies from '../../components/BlocAvisClientsVerifies.astro';
 import StickyMobileCta from '../../components/StickyMobileCta.astro';
 import { slugify } from '../../utils/slugify';
+import { formatCategoryLabel } from '../../utils/formatCategory';
 import { siteConfig } from '../../config/site.config';
 
 export async function getStaticPaths() {
@@ -25,7 +26,7 @@ const similarProducts = allProducts
   .filter(p => p.id !== product.id && p.data.categories?.some(cat => product.data.categories?.includes(cat)))
   .slice(0, 3);
 
-const brandName = product.data.titre.split(' ')[0] || siteConfig.siteName;
+const brandName = (product.data.marque && product.data.marque.trim()) || product.data.titre.split(' ')[0] || siteConfig.siteName;
 
 const rawBody = product.body || "";
 let pointsForts: string[] = [];
@@ -212,7 +213,7 @@ const breadcrumbs = [
               href={`/comparatifs/${slugify(cat)}/`}
               class="px-3 py-1 bg-slate-100 text-slate-700 hover:bg-brand-light hover:text-brand text-xs font-bold rounded-full uppercase tracking-wider transition-colors"
             >
-              {cat}
+              {formatCategoryLabel(cat)}
             </a>
           ))}
         </div>

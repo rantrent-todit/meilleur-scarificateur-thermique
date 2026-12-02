@@ -1,9 +1,10 @@
 ---
 titre: "Stiga SVP 40 G (40 cm, 32 couteaux)"
 titre_h1: "Avis Stiga SVP 40 G (40 cm, 32 couteaux)"
+marque: "Stiga"
 description_courte: "Scarificateur thermique 182 cc à 32 couteaux flottants sur 40 cm, pensé pour rénover efficacement les grandes pelouses denses et moussues."
 description_longue: "Conçu pour l'entretien exigeant des surfaces moyennes à grandes, le scarificateur thermique Stiga SVP 40 G associe un moteur 4 temps de 182 cm³, un châssis en acier rigide et un rotor de 32 couteaux flottants travaillant sur 40 cm de largeur. Une machine taillée pour éliminer durablement le feutrage et la mousse tout en protégeant la mécanique sur terrains irréguliers."
-categories: ["couteaux-mobiles","grands-terrains","avec-bac-de-ramassage"]
+categories: ["couteaux-mobiles","grands-terrains","avec-bac-de-ramassage","professionnels"]
 image_url: "https://m.media-amazon.com/images/I/51cdlWxBNdL._AC_UL960_FMwebp_QL65_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B08JH848TB/?tag=amazonwp0b-21"
 meta_title: "Avis Stiga SVP 40 G (40 cm, 32 couteaux)"

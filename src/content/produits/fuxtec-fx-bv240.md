@@ -1,6 +1,7 @@
 ---
 titre: "FUXTEC FX-BV240 (3-en-1, 4,1 kW)"
 titre_h1: "Avis FUXTEC FX-BV240 (3-en-1, 4,1 kW)"
+marque: "FUXTEC"
 description_courte: "Scarificateur thermique 3-en-1 de 4,1 kW avec largeur de 40 cm et bac de 45 L, idéal pour régénérer et démousser les grandes pelouses efficacement."
 description_longue: "Le FUXTEC FX-BV240 est un scarificateur thermique 3-en-1 doté d'un moteur 4 temps de 4,1 kW et d'une largeur de travail de 40 cm. Conçu pour scarifier, démousser et ramasser les déchets végétaux sur les terrains moyens à grands, il combine un châssis robuste en acier, deux rouleaux interchangeables et un bac collecteur de 45 litres pour redonner vigueur et densité aux pelouses asphyxiées."
 categories: ["2-en-1-emousseurs","grands-terrains","avec-bac-de-ramassage"]

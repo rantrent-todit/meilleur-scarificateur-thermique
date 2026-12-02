@@ -207,10 +207,12 @@ const itemListJsonLd = top3Products.length > 0 ? {
   </header>
 
   <!-- PODIUM TOP 3 EXCLUSIF DE CONVERSION -->
-  {top3Products.length >= 2 && (
+  {top3Products.length >= 1 && (
     <BlocVerdictTop3 
       produits={top3Products}
-      sousTitre="Les 3 modèles incontournables sélectionnés pour leur fiabilité, performance et satisfaction vérifiée"
+      sousTitre={top3Products.length >= 3
+        ? "Les 3 modèles incontournables sélectionnés pour leur fiabilité, performance et satisfaction vérifiée"
+        : "Notre sélection des modèles recommandés pour leur fiabilité, performance et satisfaction vérifiée"}
     />
   )}
 

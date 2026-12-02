@@ -1,5 +1,6 @@
 ---
 import { slugify } from '../utils/slugify';
+import { formatCategoryLabel } from '../utils/formatCategory';
 
 interface Props {
   titre?: string;
@@ -29,7 +30,7 @@ const optiqueMatch = titre ? titre.match(/(\d+x\d+)/i) : null;
 const optique = optiqueMatch ? optiqueMatch[1].toLowerCase() : null;
 const categoriesStr = categories.join(' ');
 const categorySlugs = categories.map(c => slugify(c)).join(',');
-const firstCat = categories[0] || "Matériel testé";
+const firstCat = categories[0] ? formatCategoryLabel(categories[0]) : "Matériel testé";
 ---
 
 <div 

@@ -45,10 +45,12 @@ const breadcrumbs = [
 ];
 
 const siteUrl = siteConfig.siteDomain.replace(/\/$/, '');
+// Libellé propre sans le mot "Meilleur" (réservé exclusivement à la page d'accueil)
+const cleanNicheLabel = siteConfig.siteName.replace(/^(?:le\s+|la\s+|les\s+)?meilleure?s?\s+/i, '').trim() || siteConfig.siteName;
 const collectionSchema = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": `Nos comparatifs de ${siteConfig.siteName}`,
+  "name": `Nos comparatifs : ${cleanNicheLabel}`,
   "description": `Sélectionnez une catégorie pour accéder au top des produits recommandés par nos experts.`,
   "mainEntity": {
     "@type": "ItemList",
@@ -63,7 +65,7 @@ const collectionSchema = {
 ---
 
 <Layout 
-  title={`Tous nos Comparatifs et Guides d'Achat | ${siteConfig.siteName}`}
+  title={`Tous nos Comparatifs et Guides d'Achat | ${cleanNicheLabel}`}
   description={`Accédez à l'ensemble de nos guides comparatifs par usage et catégorie. Trouvez l'équipement idéal selon vos besoins au prix le plus juste.`}
   breadcrumbs={breadcrumbs}
 >
@@ -82,7 +84,7 @@ const collectionSchema = {
       Guides & Comparatifs
     </span>
     <h1 class="text-3xl sm:text-4xl font-black text-slate-900 mb-3 tracking-tight">
-      Nos comparatifs de {siteConfig.siteName}
+      Nos comparatifs : {cleanNicheLabel}
     </h1>
     <p class="text-base text-slate-600 leading-relaxed">
       Sélectionnez une catégorie ci-dessous pour accéder au top des produits recommandés par nos experts selon vos besoins spécifiques.

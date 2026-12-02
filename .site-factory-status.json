@@ -3,66 +3,17 @@
   "domain": "meilleur-scarificateur-thermique.fr",
   "siteName": "Meilleur Scarificateur Thermique",
   "amazonTag": "amazonwp0b-21",
-  "status": "in_progress",
+  "status": "completed",
   "startedAt": "2026-12-02T00:59:32.730Z",
-  "lastUpdated": "2026-12-02T01:14:48.072Z",
-  "totalProducts": 9,
-  "completedCount": 9,
+  "lastUpdated": "2026-12-02T02:19:00.622Z",
+  "totalProducts": 20,
+  "completedCount": 20,
   "products": [
-    {
-      "asin": "B0CL721R1P",
-      "title": "FUXTEC FX-BV240ECO (2-en-1, 4,1 kW)",
-      "titre_h1": "Avis FUXTEC FX-BV240ECO (2-en-1, 4,1 kW)",
-      "slug": "fuxtec-fx-bv240eco",
-      "categories": [
-        "2-en-1-emousseurs",
-        "grands-terrains",
-        "avec-bac-de-ramassage"
-      ],
-      "status": "completed",
-      "words": 2650
-    },
-    {
-      "asin": "B0CV7MTTK9",
-      "title": "Scheppach SC55P (4 kW, 40 cm)",
-      "titre_h1": "Avis Scheppach SC55P (4 kW, 40 cm)",
-      "slug": "scheppach-sc55p",
-      "categories": [
-        "grands-terrains",
-        "avec-bac-de-ramassage"
-      ],
-      "status": "completed",
-      "words": 2736
-    },
-    {
-      "asin": "B0CL78S32Q",
-      "title": "FUXTEC FX-BV240 (3-en-1, 4,1 kW)",
-      "titre_h1": "Avis FUXTEC FX-BV240 (3-en-1, 4,1 kW)",
-      "slug": "fuxtec-fx-bv240",
-      "categories": [
-        "2-en-1-emousseurs",
-        "grands-terrains",
-        "avec-bac-de-ramassage"
-      ],
-      "status": "completed",
-      "words": 2674
-    },
-    {
-      "asin": "B0GVRXQ5QP",
-      "title": "RURIS RXH909 (5,5 CV, 40 cm)",
-      "titre_h1": "Avis RURIS RXH909 (5,5 CV, 40 cm)",
-      "slug": "ruris-rxh909",
-      "categories": [
-        "grands-terrains",
-        "avec-bac-de-ramassage"
-      ],
-      "status": "completed",
-      "words": 2213
-    },
     {
       "asin": "B0GHRDWF8J",
       "title": "AL-KO Combi Care 38,6 P (1,4 kW, 38 cm)",
       "titre_h1": "Avis AL-KO Combi Care 38,6 P (1,4 kW, 38 cm)",
+      "marque": "AL-KO",
       "slug": "al-ko-combi-care-38-6-p",
       "categories": [
         "2-en-1-emousseurs",
@@ -73,22 +24,10 @@
       "words": 3243
     },
     {
-      "asin": "B0CW6JFZWY",
-      "title": "Scheppach SC50VARIO (4 kW, 40 cm)",
-      "titre_h1": "Avis Scheppach SC50VARIO (4 kW, 40 cm)",
-      "slug": "scheppach-sc50vario",
-      "categories": [
-        "grands-terrains",
-        "2-en-1-emousseurs",
-        "avec-bac-de-ramassage"
-      ],
-      "status": "completed",
-      "words": 2606
-    },
-    {
       "asin": "B006O5II7M",
       "title": "AL-KO Combi Care 38 P Comfort (1,3 kW)",
       "titre_h1": "Avis AL-KO Combi Care 38 P Comfort (1,3 kW)",
+      "marque": "AL-KO",
       "slug": "al-ko-combi-care-38-p-comfort",
       "categories": [
         "2-en-1-emousseurs",
@@ -99,9 +38,208 @@
       "words": 2647
     },
     {
+      "asin": "B0GLH994WC",
+      "title": "Cedrus WR01 (2-en-1, 5,44 CV, 40 cm)",
+      "titre_h1": "Avis Cedrus WR01 (2-en-1, 5,44 CV, 40 cm)",
+      "marque": "Cedrus",
+      "slug": "cedrus-wr01",
+      "categories": [
+        "2-en-1-emousseurs",
+        "grands-terrains",
+        "avec-bac-de-ramassage",
+        "pas-chers-et-compacts"
+      ],
+      "status": "completed",
+      "words": 2063
+    },
+    {
+      "asin": "B00SWUUTEC",
+      "title": "Einhell GC-SC 2240 P (2,2 kW, 40 cm)",
+      "titre_h1": "Avis Einhell GC-SC 2240 P (2,2 kW, 40 cm)",
+      "marque": "Einhell",
+      "slug": "einhell-gc-sc-2240-p",
+      "categories": [
+        "einhell",
+        "grands-terrains",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2112
+    },
+    {
+      "asin": "B08568N4X8",
+      "title": "Einhell GC-SC 4240 P (4,2 kW, 40 cm)",
+      "titre_h1": "Avis Einhell GC-SC 4240 P (4,2 kW, 40 cm)",
+      "marque": "Einhell",
+      "slug": "einhell-gc-sc-4240-p",
+      "categories": [
+        "einhell",
+        "grands-terrains",
+        "avec-bac-de-ramassage",
+        "professionnels"
+      ],
+      "status": "completed",
+      "words": 2143
+    },
+    {
+      "asin": "B0CL78S32Q",
+      "title": "FUXTEC FX-BV240 (3-en-1, 4,1 kW)",
+      "titre_h1": "Avis FUXTEC FX-BV240 (3-en-1, 4,1 kW)",
+      "marque": "FUXTEC",
+      "slug": "fuxtec-fx-bv240",
+      "categories": [
+        "2-en-1-emousseurs",
+        "grands-terrains",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2674
+    },
+    {
+      "asin": "B0CL721R1P",
+      "title": "FUXTEC FX-BV240ECO (2-en-1, 4,1 kW)",
+      "titre_h1": "Avis FUXTEC FX-BV240ECO (2-en-1, 4,1 kW)",
+      "marque": "FUXTEC",
+      "slug": "fuxtec-fx-bv240eco",
+      "categories": [
+        "2-en-1-emousseurs",
+        "grands-terrains",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2650
+    },
+    {
+      "asin": "B0GY51QJQK",
+      "title": "Güde GBV 400-196 (2-en-1, 4 kW, 40 cm)",
+      "titre_h1": "Avis Güde GBV 400-196 (2-en-1, 4 kW, 40 cm)",
+      "marque": "Güde",
+      "slug": "gude-gbv-400-196",
+      "categories": [
+        "2-en-1-emousseurs",
+        "grands-terrains",
+        "avec-bac-de-ramassage",
+        "professionnels"
+      ],
+      "status": "completed",
+      "words": 1883
+    },
+    {
+      "asin": "B0GMXTYV4S",
+      "title": "Hyundai HYSC225X (7,5 CV, 44 cm)",
+      "titre_h1": "Avis Hyundai HYSC225X (7,5 CV, 44 cm)",
+      "marque": "Hyundai",
+      "slug": "hyundai-hysc225x",
+      "categories": [
+        "2-en-1-emousseurs",
+        "grands-terrains",
+        "avec-bac-de-ramassage",
+        "professionnels"
+      ],
+      "status": "completed",
+      "words": 2314
+    },
+    {
+      "asin": "B00O9515X8",
+      "title": "Loncin Scarificateur Thermique 42 cm (123 cm³)",
+      "titre_h1": "Avis Loncin Scarificateur Thermique 42 cm (123 cm³)",
+      "marque": "Loncin",
+      "slug": "loncin-scarificateur-thermique-42cm",
+      "categories": [
+        "grands-terrains",
+        "professionnels",
+        "couteaux-mobiles"
+      ],
+      "status": "completed",
+      "words": 2069
+    },
+    {
+      "asin": "B0GVRXQ5QP",
+      "title": "RURIS RXH909 (5,5 CV, 40 cm)",
+      "titre_h1": "Avis RURIS RXH909 (5,5 CV, 40 cm)",
+      "marque": "RURIS",
+      "slug": "ruris-rxh909",
+      "categories": [
+        "grands-terrains",
+        "avec-bac-de-ramassage",
+        "professionnels"
+      ],
+      "status": "completed",
+      "words": 2213
+    },
+    {
+      "asin": "B0CW6JFZWY",
+      "title": "Scheppach SC50VARIO (4 kW, 40 cm)",
+      "titre_h1": "Avis Scheppach SC50VARIO (4 kW, 40 cm)",
+      "marque": "Scheppach",
+      "slug": "scheppach-sc50vario",
+      "categories": [
+        "grands-terrains",
+        "2-en-1-emousseurs",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2606
+    },
+    {
+      "asin": "B0CV7MTTK9",
+      "title": "Scheppach SC55P (4 kW, 40 cm)",
+      "titre_h1": "Avis Scheppach SC55P (4 kW, 40 cm)",
+      "marque": "Scheppach",
+      "slug": "scheppach-sc55p",
+      "categories": [
+        "grands-terrains",
+        "avec-bac-de-ramassage"
+      ],
+      "status": "completed",
+      "words": 2736
+    },
+    {
+      "asin": "B08JH848TB",
+      "title": "Stiga SVP 40 G (40 cm, 32 couteaux)",
+      "titre_h1": "Avis Stiga SVP 40 G (40 cm, 32 couteaux)",
+      "marque": "Stiga",
+      "slug": "stiga-svp-40-g",
+      "categories": [
+        "couteaux-mobiles",
+        "grands-terrains",
+        "avec-bac-de-ramassage",
+        "professionnels"
+      ],
+      "status": "completed",
+      "words": 2503
+    },
+    {
+      "asin": "B08ZCZXQHZ",
+      "title": "VidaXL Scarificateur Autoportée 100 cm",
+      "titre_h1": "Avis VidaXL Scarificateur Autoportée 100 cm",
+      "marque": "VidaXL",
+      "slug": "vidaxl-scarificateur-autoportee-100cm",
+      "categories": [
+        "attelables-tracteur-tondeuse",
+        "pas-chers-et-compacts"
+      ],
+      "status": "completed",
+      "words": 2228
+    },
+    {
+      "asin": "B0CF167B99",
+      "title": "VidaXL Scarificateur Autoportée 109 cm",
+      "titre_h1": "Avis VidaXL Scarificateur Autoportée 109 cm",
+      "marque": "VidaXL",
+      "slug": "vidaxl-scarificateur-autoportee-109cm",
+      "categories": [
+        "attelables-tracteur-tondeuse",
+        "grands-terrains"
+      ],
+      "status": "completed",
+      "words": 2274
+    },
+    {
       "asin": "B0BSS9K21K",
       "title": "VITO Scarificateur Thermique (5,4 CV, 40 cm)",
       "titre_h1": "Avis VITO Scarificateur Thermique (5,4 CV, 40 cm)",
+      "marque": "VITO",
       "slug": "vito-scarificateur-thermique-40cm",
       "categories": [
         "grands-terrains",
@@ -111,17 +249,61 @@
       "words": 2556
     },
     {
-      "asin": "B08JH848TB",
-      "title": "Stiga SVP 40 G (40 cm, 32 couteaux)",
-      "titre_h1": "Avis Stiga SVP 40 G (40 cm, 32 couteaux)",
-      "slug": "stiga-svp-40-g",
+      "asin": "B073QPYWHV",
+      "title": "Wiltec Scarificateur Aérateur Tracté 90 cm",
+      "titre_h1": "Avis Wiltec Scarificateur Aérateur Tracté 90 cm",
+      "marque": "Wiltec",
+      "slug": "wiltec-scarificateur-aerateur-90cm",
       "categories": [
-        "couteaux-mobiles",
-        "grands-terrains",
-        "avec-bac-de-ramassage"
+        "attelables-tracteur-tondeuse",
+        "grands-terrains"
       ],
       "status": "completed",
-      "words": 2503
+      "words": 2413
+    },
+    {
+      "asin": "B073QQ9J63",
+      "title": "Wiltec Scarificateur Tracté 120 cm",
+      "titre_h1": "Avis Wiltec Scarificateur Tracté 120 cm",
+      "marque": "Wiltec",
+      "slug": "wiltec-scarificateur-tracte-120cm",
+      "categories": [
+        "attelables-tracteur-tondeuse",
+        "grands-terrains",
+        "professionnels"
+      ],
+      "status": "completed",
+      "words": 2012
+    },
+    {
+      "asin": "B073QQKK25",
+      "title": "Wiltec Scarificateur Traîné 100 cm",
+      "titre_h1": "Avis Wiltec Scarificateur Traîné 100 cm",
+      "marque": "Wiltec",
+      "slug": "wiltec-scarificateur-traine-100cm",
+      "categories": [
+        "attelables-tracteur-tondeuse",
+        "grands-terrains",
+        "pas-chers-et-compacts"
+      ],
+      "status": "completed",
+      "words": 1953
     }
-  ]
+  ],
+  "completedAt": "2026-12-02T02:19:00.623Z",
+  "git": {
+    "success": true,
+    "createdNewCommit": true,
+    "nothingToCommit": false,
+    "alreadyUpToDate": false,
+    "commitSha": "14a61ffd1a70345063141cf85cdb98207fb713dd",
+    "commitShortSha": "14a61ff",
+    "commitMessage": "feat(site): initialisation du site Meilleur Scarificateur Thermique (9 fiches, 0 comparatifs)",
+    "commitUrl": "https://github.com/rantrent-todit/meilleur-scarificateur-thermique/commit/14a61ffd1a70345063141cf85cdb98207fb713dd",
+    "repoUrl": "https://github.com/rantrent-todit/meilleur-scarificateur-thermique",
+    "repoName": "rantrent-todit/meilleur-scarificateur-thermique",
+    "isVerifiedOnRemote": true,
+    "filesChangedCount": 11
+  },
+  "totalCategories": 8
 }

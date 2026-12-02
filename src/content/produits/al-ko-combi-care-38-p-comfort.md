@@ -1,6 +1,7 @@
 ---
 titre: "AL-KO Combi Care 38 P Comfort (1,3 kW)"
 titre_h1: "Avis AL-KO Combi Care 38 P Comfort (1,3 kW)"
+marque: "AL-KO"
 description_courte: "Scarificateur thermique 2-en-1 AL-KO Combi Care 38 P Comfort (1,3 kW) avec bac 55 L : test vérifié, performances terrain et avis détaillé."
 description_longue: "L'AL-KO Combi Care 38 P Comfort (1,3 kW) associe la liberté d'un moteur thermique 4 temps à la polyvalence d'un système 2-en-1 avec rouleau scarificateur à lames acier, rouleau aérateur à griffes et bac de ramassage de 55 litres. Pensé pour les pelouses de taille moyenne à grande, cet appareil compact et léger promet une remise en état complète du gazon sans contrainte de rallonge électrique."
 categories: ["2-en-1-emousseurs","avec-bac-de-ramassage","pas-chers-et-compacts"]

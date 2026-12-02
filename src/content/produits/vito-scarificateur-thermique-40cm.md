@@ -1,6 +1,7 @@
 ---
 titre: "VITO Scarificateur Thermique (5,4 CV, 40 cm)"
 titre_h1: "Avis VITO Scarificateur Thermique (5,4 CV, 40 cm)"
+marque: "VITO"
 description_courte: "Test complet du scarificateur thermique VITO 5,4 CV et 40 cm : moteur 4 temps puissant, double rouleau 2-en-1 et grande efficacité sur pelouse."
 description_longue: "Le VITO Scarificateur Thermique de 5,4 CV et 40 cm de largeur de travail s'adresse aux propriétaires de terrains moyens à vastes qui souhaitent régénérer leur pelouse en profondeur sans contrainte de câble. Doté d'une motorisation 4 temps endurante et d'un système polyvalent combinant rouleau scarificateur et rouleau démousseur, cet appareil mise sur l'efficacité mécanique pure pour éliminer la mousse, le feutre végétal et aérer les sols compactés."
 categories: ["grands-terrains","avec-bac-de-ramassage"]

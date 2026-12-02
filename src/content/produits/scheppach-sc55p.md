@@ -1,6 +1,7 @@
 ---
 titre: "Scheppach SC55P (4 kW, 40 cm)"
 titre_h1: "Avis Scheppach SC55P (4 kW, 40 cm)"
+marque: "Scheppach"
 description_courte: "Découvrez notre test vérifié du scarificateur thermique Scheppach SC55P 212 cm3 de 4 kW : puissance, 40 cm de coupe, confort d'usage et fiabilité."
 description_longue: "Équipé d'un moteur thermique 4 temps de 212 cm3 développant 4 kW et d'une largeur de travail de 40 cm, le Scheppach SC55P cible les propriétaires de grands terrains souhaitant régénérer une pelouse dense sans contrainte de câble. Notre avis vérifié détaille sa conception mécanique, ses performances de scarification, son comportement sur la durée et son positionnement face aux autres modèles thermiques du marché."
 categories: ["grands-terrains","avec-bac-de-ramassage"]

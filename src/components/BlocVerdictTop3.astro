@@ -28,8 +28,13 @@ const top3 = produits.slice(0, 3);
 if (top3.length === 0) return null;
 
 const winner = top3[0];
-const second = top3[1] || top3[0];
-const third = top3[2] || top3[0];
+const second = top3[1] || null;
+const third = top3[2] || null;
+const gridColsClass = top3.length === 1
+  ? 'grid grid-cols-1 max-w-md mx-auto gap-6 items-stretch'
+  : top3.length === 2
+    ? 'grid grid-cols-1 lg:grid-cols-2 max-w-4xl mx-auto gap-6 items-stretch'
+    : 'grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch';
 ---
 
 <section class="my-14">
@@ -51,8 +56,8 @@ const third = top3[2] || top3[0];
     )}
   </div>
 
-  <!-- Grille épurée 3 colonnes -->
-  <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+  <!-- Grille épurée adaptative (1, 2 ou 3 colonnes sans duplication) -->
+  <div class={gridColsClass}>
     <!-- N°1 : Le Grand Gagnant -->
     {winner && (
       <div class="bg-white rounded-2xl border-2 border-brand p-6 flex flex-col justify-between shadow-md hover:shadow-xl transition-all relative">
