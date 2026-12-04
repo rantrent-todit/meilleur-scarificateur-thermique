@@ -81,7 +81,9 @@ const gridColsClass = top3.length === 1
 
         <div class="mt-4 pt-4 border-t border-slate-100 space-y-3">
           <BoutonAmazon 
-            href={winner.data.lien_affiliation} 
+            href={winner.data.lien_affiliation}
+            trackPos="verdict-top3-1"
+            trackTitle={winner.data.titre} 
             variant="winner"
             texte="Vérifier le meilleur prix"
             sousTexte="En stock officiel sur Amazon.fr"
@@ -120,7 +122,9 @@ const gridColsClass = top3.length === 1
 
         <div class="mt-4 pt-4 border-t border-slate-100 space-y-3">
           <BoutonAmazon 
-            href={second.data.lien_affiliation} 
+            href={second.data.lien_affiliation}
+            trackPos="verdict-top3-2"
+            trackTitle={second.data.titre} 
             variant="compact"
             texte="Vérifier le meilleur prix"
             sousTexte="En stock officiel sur Amazon.fr"
@@ -159,7 +163,9 @@ const gridColsClass = top3.length === 1
 
         <div class="mt-4 pt-4 border-t border-slate-100 space-y-3">
           <BoutonAmazon 
-            href={third.data.lien_affiliation} 
+            href={third.data.lien_affiliation}
+            trackPos="verdict-top3-3"
+            trackTitle={third.data.titre} 
             variant="compact"
             texte="Vérifier le meilleur prix"
             sousTexte="En stock officiel sur Amazon.fr"
